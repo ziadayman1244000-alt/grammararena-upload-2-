@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 2,
+  "title": "Grammar Arena",
+  "description": "A cinematic 3D English grammar quiz where students race through 10 timed levels, climb the shared hall of fame, and unlock a winner's prize wheel.",
+  "defaultCaptions": {
+    "x": "Grammar Arena — 10 timed English grammar levels, one shared hall of fame.",
+    "facebook": "Challenge your grammar skills in Grammar Arena. Complete 10 levels, score points, and earn your place on the hall of fame.",
+    "reddit": "Grammar Arena is a 3D English grammar quiz with timed levels, rankings, and a winner's prize wheel.",
+    "discord": "Enter Grammar Arena: 10 levels, timed grammar questions, shared rankings, and a prize wheel for champions."
+  },
+  "assets": {
+    "og": "assets/share/og.png",
+    "favicon": "assets/share/favicon.png"
+  }
+}
